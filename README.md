@@ -11,7 +11,7 @@ A desktop application to track income, expenses, budgets, investments and financ
 - Generate financial reports
 - Track progress towards financial goals (savings, debt payoffs, credit score etc)
 - Give budget alerts
-- Compare earnings, spending and investments from the past day, week, month, quarter, ...
+- Compare earnings, spending and investments from the past day, week, month, quarter, etc., and possibly suggest decisions to avoid to avoid the losses if there are any
 
 ## Status
 Currently in development
